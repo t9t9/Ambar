@@ -1,5 +1,7 @@
 # ÁMBAR · 안개의 도시
 
+**한국어**　·　[English](README.en.md)　·　[Download English edition](https://github.com/t9t9/Ambar/releases/latest/download/Ambar-EN.exe)
+
 [![안개의 도시 메인 화면](photos/01-main-menu.jpg)](photos/01-main-menu.jpg)
 
 **[Windows용 Ambar.exe 다운로드](https://github.com/t9t9/Ambar/releases/latest/download/Ambar.exe)**　·　[릴리스 정보](https://github.com/t9t9/Ambar/releases/latest)　·　Windows 10 / 11 x64
