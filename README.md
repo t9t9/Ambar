@@ -1,26 +1,24 @@
 # ÁMBAR · 안개의 도시
 
-**한국어**　·　[English](README.en.md)　·　[Download English edition](https://github.com/t9t9/Ambar/releases/latest/download/Ambar-EN.exe)
+**[▶ 브라우저에서 바로 플레이](https://t9t9.github.io/Ambar/?lang=ko)**　·　**한국어** · [English](README.en.md)
 
-[![안개의 도시 메인 화면](photos/v1.1/01-main-menu.jpg)](photos/v1.1/01-main-menu.jpg)
+[![케이블카에서 뛰어내려 언덕에 착지하기](gif/web.gif)](https://t9t9.github.io/Ambar/?lang=ko)
 
-**[Windows용 Ambar.exe 다운로드](https://github.com/t9t9/Ambar/releases/latest/download/Ambar.exe)**　·　[릴리스 정보](https://github.com/t9t9/Ambar/releases/latest)　·　Windows 10 / 11 x64
+금빛 다리의 끝에서 도시의 길은 위로 감겨 올라갑니다. 케이블카가 마지막 아치를 지날 때, 발아래 안개 속을 들여다보세요. 검은 옷을 입은 뱃사공이 노를 내려놓고 풍등을 띄웁니다. 객차에서 뛰어내려 바람을 타면 그 작은 불빛을 따라갈 수 있어요.
 
-금빛 다리를 건너면 집들이 나선형 길을 따라 늘어선 도시가 펼쳐집니다. 여섯 정거장을 순환하는 케이블카를 타고 다음 탑으로 건너가거나, 마음에 드는 풍경이 보이면 객차에서 뛰어내려 천을 펼쳐 보세요.
+**웹 버전**에서는 Windows판의 C++ 도시 생성기와 Rust 이동·충돌 물리를 WebAssembly로 빌드했습니다. WebGL 2가 나선길과 창문, 펄럭이는 천을 그리고 Web Audio로 배경 음악과 효과음을 재생합니다. 여섯 정류장을 도는 케이블카를 타거나 **T**로 도시 상공을, **B**로 수면 위를 둘러보세요.
 
-**v1.1** · **B**를 누르면 다리 아래 안개층에서 배를 따라갑니다. 뱃사공이 노를 멈추면 풍등이 3~6개씩 떠올라요. 케이블카 지붕 아래 청록색 등을 세면 다음 정류장 번호를 알 수 있습니다.
+WebGL 2와 그래픽 가속이 필요합니다. 터치 화면에서는 왼쪽 스틱을 밀어 이동하고 오른쪽을 드래그해 시점을 바꾸세요. 두 손가락으로 확대·축소할 수 있습니다.
 
-## 플레이 장면
+**Windows x64** · [한국어](https://github.com/t9t9/Ambar/releases/latest/download/Ambar.exe) · [English](https://github.com/t9t9/Ambar/releases/latest/download/Ambar-EN.exe) · [Releases](https://github.com/t9t9/Ambar/releases/latest)
 
-| [![나선길 달리기](gif/v1.1/01-spiral-streets.gif)](gif/v1.1/01-spiral-streets.gif) | [![케이블카에서 뛰어내려 활공하기](gif/v1.1/02-cable-car-flight.gif)](gif/v1.1/02-cable-car-flight.gif) |
-| :---: | :---: |
-| **나선길 달리기** | **케이블카에서 뛰어내려 활공하기** |
-| [![안개층의 풍등 배](gif/v1.1/03-lantern-boats.gif)](gif/v1.1/03-lantern-boats.gif) | [![드론으로 보는 야경](gif/v1.1/04-city-tour.gif)](gif/v1.1/04-city-tour.gif) |
-| **안개층의 풍등 배** | **드론으로 보는 야경** |
+### City of Mist · [Play in English](https://t9t9.github.io/Ambar/?lang=en)
+
+The streets spiral above a sea of mist. Ride a cable car from the Golden Bridge and unfold your glider to follow the lanterns. The web edition brings the original C++ city and Rust physics to WebAssembly, with WebGL 2 rendering and Web Audio. [English story, development notes and controls](README.en.md)
 
 ## 첫 여행
 
-1. **Ambar.exe**를 실행하고 **여행 시작**을 선택하세요. 별도 설치 없이 실행됩니다.
+1. 웹에서 **여행 시작**을 선택하세요. **H**를 누르면 언제든 조작법을 확인할 수 있어요.
 2. 다리 오른쪽의 청록색 승강장에서 **F**를 누르세요. 운행 중이면 다음 객차가 도착할 때 탑승합니다.
 3. 객차에서 **1~6**으로 내릴 역을 선택하세요. 직접 날아가려면 **Space**로 뛰어내린 뒤 공중에서 **Space**를 한 번 더 누르세요.
 
@@ -38,20 +36,22 @@
 | **F2** · **F11** | 렌더링 해상도 변경 · 전체 화면 전환 |
 | **H** · **Esc** | 조작 안내 · 메인 화면 |
 
+웹에서는 오른쪽 위 버튼으로 전체 화면을 전환할 수 있습니다.
+
 ## 도시의 풍경
 
-[![안개 위 도시의 야경](photos/v1.1/12-city-panorama.jpg)](photos/v1.1/12-city-panorama.jpg)
-
-| [![금빛 다리](photos/v1.1/02-golden-bridge.jpg)](photos/v1.1/02-golden-bridge.jpg) | [![등불 골목](photos/v1.1/03-lantern-alley.jpg)](photos/v1.1/03-lantern-alley.jpg) |
+| [![안개의 도시](photos/web/01.jpg)](photos/web/01.jpg) | [![금빛 다리](photos/web/02.jpg)](photos/web/02.jpg) |
 | :---: | :---: |
-| **금빛 다리** | **등불 골목** |
-| [![나선길 오르막](photos/v1.1/04-spiral-street.jpg)](photos/v1.1/04-spiral-street.jpg) | [![연결교 아래에서](photos/v1.1/11-viaduct.jpg)](photos/v1.1/11-viaduct.jpg) |
-| **나선길 오르막** | **연결교 아래에서** |
-| [![케이블카 탑승](photos/v1.1/05-cable-car.jpg)](photos/v1.1/05-cable-car.jpg) | [![탑 사이로 활공](photos/v1.1/06-glider.jpg)](photos/v1.1/06-glider.jpg) |
-| **케이블카 탑승** | **탑 사이로 활공** |
-| [![언덕길에 착지](photos/v1.1/07-hilltop-landing.jpg)](photos/v1.1/07-hilltop-landing.jpg) | [![안개 속 뱃사공](photos/v1.1/08-boatman.jpg)](photos/v1.1/08-boatman.jpg) |
-| **언덕길에 착지** | **안개 속 뱃사공** |
-| [![풍등을 띄우는 순간](photos/v1.1/09-lantern-launch.jpg)](photos/v1.1/09-lantern-launch.jpg) | [![아치 위로 오르는 풍등](photos/v1.1/10-night-sky.jpg)](photos/v1.1/10-night-sky.jpg) |
-| **풍등을 띄우는 순간** | **아치 위로 오르는 풍등** |
+| **안개의 도시** | **금빛 다리** |
+| [![첫 승강장](photos/web/03.jpg)](photos/web/03.jpg) | [![케이블카에서 내려다본 야경](photos/web/04.jpg)](photos/web/04.jpg) |
+| **첫 승강장** | **케이블카에서 내려다본 야경** |
+| [![아치 사이로 활공](photos/web/05.jpg)](photos/web/05.jpg) | [![지붕을 스치는 비행](photos/web/06.jpg)](photos/web/06.jpg) |
+| **아치 사이로 활공** | **지붕을 스치는 비행** |
+| [![언덕길 착지](photos/web/07.jpg)](photos/web/07.jpg) | [![꽃이 핀 골목](photos/web/08.jpg)](photos/web/08.jpg) |
+| **언덕길 착지** | **꽃이 핀 골목** |
+| [![다리와 나선길의 교차점](photos/web/09.jpg)](photos/web/09.jpg) | [![나선탑 위에서](photos/web/10.jpg)](photos/web/10.jpg) |
+| **다리와 나선길의 교차점** | **나선탑 위에서** |
+| [![안개 속 뱃사공](photos/web/11.jpg)](photos/web/11.jpg) | [![풍등을 따라](photos/web/12.jpg)](photos/web/12.jpg) |
+| **안개 속 뱃사공** | **풍등을 따라** |
 
-C++ · Rust · Direct3D 11　|　글꼴 [Pretendard](https://github.com/orioncactus/pretendard) · SIL Open Font License 1.1
+C++ · Rust · WebAssembly · WebGL 2 · Direct3D 11　|　[Pretendard](https://github.com/orioncactus/pretendard) · [OFL 1.1](OFL.txt)

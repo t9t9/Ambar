@@ -1,26 +1,22 @@
 # ÁMBAR · City of Mist
 
-[한국어](README.md)　·　**English**
+**[▶ Play in your browser](https://t9t9.github.io/Ambar/?lang=en)**　·　[한국어](README.md) · **English**
 
-[![City of Mist · Main menu](photos/v1.1/01-main-menu-en.jpg)](photos/v1.1/01-main-menu-en.jpg)
+[![Ride, glide and land on a hillside](gif/web.gif)](https://t9t9.github.io/Ambar/?lang=en)
 
-**[Download Ambar-EN.exe](https://github.com/t9t9/Ambar/releases/latest/download/Ambar-EN.exe)**　·　[Release notes](https://github.com/t9t9/Ambar/releases/latest)　·　Windows 10 / 11 x64
+At the end of the Golden Bridge, the streets begin to spiral upward. As the cable car passes the last arch, look down into the mist. A rower dressed in black puts down the oar and releases a handful of lanterns. Leap from the cabin, open your glider and follow their light.
 
-Cross the Golden Bridge into a city of lantern-lit houses stacked along spiraling streets. Ride the six-stop cable car loop between towers, or jump off mid-ride and open your glider to explore the rooftops.
+**Web edition** · The Windows game's C++ city generator and Rust movement and collision systems now run in WebAssembly. WebGL 2 draws the winding streets, glowing windows and billowing cloth. Web Audio plays the original synthesized score and sound effects. Ride the six-stop loop, press **T** for an aerial tour or **B** to follow a boat.
 
-**New in v1.1** · Press **B** to follow a boat beneath the bridges. When the rower pauses, watch three to six lanterns drift up through the city. On the cable car, count the turquoise lights below the roof to find the next stop number.
+Requires WebGL 2 and hardware acceleration. On touchscreens, move with the left stick, drag on the right to look around, and pinch to zoom.
 
-## Gameplay
+**Windows x64** · [한국어](https://github.com/t9t9/Ambar/releases/latest/download/Ambar.exe) · [English](https://github.com/t9t9/Ambar/releases/latest/download/Ambar-EN.exe) · [Releases](https://github.com/t9t9/Ambar/releases/latest)
 
-| [![Running the spiral streets](gif/v1.1/01-spiral-streets.gif)](gif/v1.1/01-spiral-streets.gif) | [![From cable car to glider](gif/v1.1/02-cable-car-flight-en.gif)](gif/v1.1/02-cable-car-flight-en.gif) |
-| :---: | :---: |
-| **Running the spiral streets** | **From cable car to glider** |
-| [![Lantern boats in the mist](gif/v1.1/03-lantern-boats.gif)](gif/v1.1/03-lantern-boats.gif) | [![A night flight over the city](gif/v1.1/04-city-tour.gif)](gif/v1.1/04-city-tour.gif) |
-| **Lantern boats in the mist** | **A night flight over the city** |
+
 
 ## Your first ride
 
-1. Run **Ambar-EN.exe** and select **Begin Journey**. No installation is required.
+1. Select **Begin journey** in your browser. Press **H** any time to see the controls.
 2. Walk to the turquoise platform on the right side of the bridge. Press **F** to board. If the car is away, stay on the platform and you'll board automatically when it arrives.
 3. Choose a stop with **1–6**. To leave before you reach it, press **Space** to jump off, then press **Space** again to open your glider.
 
@@ -38,20 +34,22 @@ Cross the Golden Bridge into a city of lantern-lit houses stacked along spiralin
 | **F2** · **F11** | Cycle render resolution · Toggle fullscreen |
 | **H** · **Esc** | Show controls · Return to the main menu |
 
+On the web, the top-right button also toggles fullscreen.
+
 ## Around the city
 
-[![City lights above the mist](photos/v1.1/12-city-panorama.jpg)](photos/v1.1/12-city-panorama.jpg)
-
-| [![The Golden Bridge](photos/v1.1/02-golden-bridge-en.jpg)](photos/v1.1/02-golden-bridge-en.jpg) | [![Lantern Alley](photos/v1.1/03-lantern-alley.jpg)](photos/v1.1/03-lantern-alley.jpg) |
+| [![City of Mist](photos/web/01.jpg)](photos/web/01.jpg) | [![The Golden Bridge](photos/web/02.jpg)](photos/web/02.jpg) |
 | :---: | :---: |
-| **The Golden Bridge** | **Lantern Alley** |
-| [![The spiral climb](photos/v1.1/04-spiral-street.jpg)](photos/v1.1/04-spiral-street.jpg) | [![Under the viaduct](photos/v1.1/11-viaduct.jpg)](photos/v1.1/11-viaduct.jpg) |
-| **The spiral climb** | **Under the viaduct** |
-| [![Aboard the cable car](photos/v1.1/05-cable-car-en.jpg)](photos/v1.1/05-cable-car-en.jpg) | [![Gliding between towers](photos/v1.1/06-glider.jpg)](photos/v1.1/06-glider.jpg) |
-| **Aboard the cable car** | **Gliding between towers** |
-| [![Touchdown on the hill](photos/v1.1/07-hilltop-landing.jpg)](photos/v1.1/07-hilltop-landing.jpg) | [![The boatman](photos/v1.1/08-boatman.jpg)](photos/v1.1/08-boatman.jpg) |
-| **Touchdown on the hill** | **The boatman** |
-| [![Launching a sky lantern](photos/v1.1/09-lantern-launch.jpg)](photos/v1.1/09-lantern-launch.jpg) | [![Lanterns above the arches](photos/v1.1/10-night-sky.jpg)](photos/v1.1/10-night-sky.jpg) |
-| **Launching a sky lantern** | **Lanterns above the arches** |
+| **City of Mist** | **The Golden Bridge** |
+| [![First platform](photos/web/03.jpg)](photos/web/03.jpg) | [![The view from the cable car](photos/web/04.jpg)](photos/web/04.jpg) |
+| **First platform** | **The view from the cable car** |
+| [![Gliding between arches](photos/web/05.jpg)](photos/web/05.jpg) | [![Over the rooftops](photos/web/06.jpg)](photos/web/06.jpg) |
+| **Gliding between arches** | **Over the rooftops** |
+| [![Hillside landing](photos/web/07.jpg)](photos/web/07.jpg) | [![Flowers on the spiral street](photos/web/08.jpg)](photos/web/08.jpg) |
+| **Hillside landing** | **Flowers on the spiral street** |
+| [![Where the roads meet](photos/web/09.jpg)](photos/web/09.jpg) | [![Above the spiral tower](photos/web/10.jpg)](photos/web/10.jpg) |
+| **Where the roads meet** | **Above the spiral tower** |
+| [![The lantern keeper](photos/web/11.jpg)](photos/web/11.jpg) | [![Following the lights](photos/web/12.jpg)](photos/web/12.jpg) |
+| **The lantern keeper** | **Following the lights** |
 
-C++ · Rust · Direct3D 11　|　Typeface [Pretendard](https://github.com/orioncactus/pretendard) · SIL Open Font License 1.1
+C++ · Rust · WebAssembly · WebGL 2 · Direct3D 11　|　[Pretendard](https://github.com/orioncactus/pretendard) · [OFL 1.1](OFL.txt)
