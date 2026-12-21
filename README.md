@@ -1,18 +1,20 @@
-# ÁMBAR · 안개의 도시
+# ÁMBAR · 빛의 도시
 
 **[▶ 브라우저에서 바로 플레이](https://t9t9.github.io/Ambar/?lang=ko)**　·　**한국어** · [English](README.en.md)
 
-[![케이블카에서 뛰어내려 언덕에 착지하기](gif/web.gif)](https://t9t9.github.io/Ambar/?lang=ko)
+<a href="https://t9t9.github.io/Ambar/?lang=ko"><img src="gif/web.gif" width="800" height="450" alt="케이블카에서 뛰어내려 언덕에 착지하기"></a>
 
-금빛 다리의 끝에서 도시의 길은 위로 감겨 올라갑니다. 케이블카가 마지막 아치를 지날 때, 발아래 안개 속을 들여다보세요. 검은 옷을 입은 뱃사공이 노를 내려놓고 풍등을 띄웁니다. 객차에서 뛰어내려 바람을 타면 그 작은 불빛을 따라갈 수 있어요.
+빛의 도시에서 나만의 길을 찾는 여행은 금빛 다리에서 시작됩니다. 케이블카가 마지막 아치를 지날 때, 발아래 안개 속을 들여다보세요. 검은 옷을 입은 뱃사공이 노를 내려놓고 풍등을 띄웁니다. 객차에서 뛰어내려 바람을 타면 그 작은 불빛을 따라갈 수 있어요.
 
 **웹 버전**에서는 Windows판의 C++ 도시 생성기와 Rust 이동·충돌 물리를 WebAssembly로 빌드했습니다. WebGL 2가 나선길과 창문, 펄럭이는 천을 그리고 Web Audio로 배경 음악과 효과음을 재생합니다. 여섯 정류장을 도는 케이블카를 타거나 **T**로 도시 상공을, **B**로 수면 위를 둘러보세요.
 
 WebGL 2와 그래픽 가속이 필요합니다. 터치 화면에서는 왼쪽 스틱을 밀어 이동하고 오른쪽을 드래그해 시점을 바꾸세요. 두 손가락으로 확대·축소할 수 있습니다.
 
+[소스 코드와 빌드 방법](source/README.md)
+
 **Windows x64** · [한국어](https://github.com/t9t9/Ambar/releases/latest/download/Ambar.exe) · [English](https://github.com/t9t9/Ambar/releases/latest/download/Ambar-EN.exe) · [Releases](https://github.com/t9t9/Ambar/releases/latest)
 
-### City of Mist · [Play in English](https://t9t9.github.io/Ambar/?lang=en)
+### City of Light · [Play in English](https://t9t9.github.io/Ambar/?lang=en)
 
 The streets spiral above a sea of mist. Ride a cable car from the Golden Bridge and unfold your glider to follow the lanterns. The web edition brings the original C++ city and Rust physics to WebAssembly, with WebGL 2 rendering and Web Audio. [English story, development notes and controls](README.en.md)
 
@@ -38,11 +40,15 @@ The streets spiral above a sea of mist. Ride a cable car from the Golden Bridge 
 
 웹에서는 오른쪽 위 버튼으로 전체 화면을 전환할 수 있습니다.
 
+웹에서는 오른쪽 위 버튼으로 전체 화면을 전환할 수 있습니다.
+
+웹에서는 오른쪽 위 버튼으로 전체 화면을 전환할 수 있습니다.
+
 ## 도시의 풍경
 
-| [![안개의 도시](photos/web/01.jpg)](photos/web/01.jpg) | [![금빛 다리](photos/web/02.jpg)](photos/web/02.jpg) |
+| [![빛의 도시](photos/web/01.jpg)](photos/web/01.jpg) | [![금빛 다리](photos/web/02.jpg)](photos/web/02.jpg) |
 | :---: | :---: |
-| **안개의 도시** | **금빛 다리** |
+| **빛의 도시** | **금빛 다리** |
 | [![첫 승강장](photos/web/03.jpg)](photos/web/03.jpg) | [![케이블카에서 내려다본 야경](photos/web/04.jpg)](photos/web/04.jpg) |
 | **첫 승강장** | **케이블카에서 내려다본 야경** |
 | [![아치 사이로 활공](photos/web/05.jpg)](photos/web/05.jpg) | [![지붕을 스치는 비행](photos/web/06.jpg)](photos/web/06.jpg) |

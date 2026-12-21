@@ -1,14 +1,16 @@
-# ÁMBAR · City of Mist
+# ÁMBAR · City of Light
 
 **[▶ Play in your browser](https://t9t9.github.io/Ambar/?lang=en)**　·　[한국어](README.md) · **English**
 
-[![Ride, glide and land on a hillside](gif/web.gif)](https://t9t9.github.io/Ambar/?lang=en)
+<a href="https://t9t9.github.io/Ambar/?lang=en"><img src="gif/web.gif" width="800" height="450" alt="Ride, glide and land on a hillside"></a>
 
-At the end of the Golden Bridge, the streets begin to spiral upward. As the cable car passes the last arch, look down into the mist. A rower dressed in black puts down the oar and releases a handful of lanterns. Leap from the cabin, open your glider and follow their light.
+Your journey through the City of Light begins on the Golden Bridge. As the cable car passes the last arch, look down into the mist. A rower dressed in black puts down the oar and releases a handful of lanterns. Leap from the cabin, open your glider and follow their light.
 
 **Web edition** · The Windows game's C++ city generator and Rust movement and collision systems now run in WebAssembly. WebGL 2 draws the winding streets, glowing windows and billowing cloth. Web Audio plays the original synthesized score and sound effects. Ride the six-stop loop, press **T** for an aerial tour or **B** to follow a boat.
 
 Requires WebGL 2 and hardware acceleration. On touchscreens, move with the left stick, drag on the right to look around, and pinch to zoom.
+
+[Source code and build instructions](source/README.md)
 
 **Windows x64** · [한국어](https://github.com/t9t9/Ambar/releases/latest/download/Ambar.exe) · [English](https://github.com/t9t9/Ambar/releases/latest/download/Ambar-EN.exe) · [Releases](https://github.com/t9t9/Ambar/releases/latest)
 
@@ -36,11 +38,15 @@ Requires WebGL 2 and hardware acceleration. On touchscreens, move with the left 
 
 On the web, the top-right button also toggles fullscreen.
 
+On the web, the top-right button also toggles fullscreen.
+
+On the web, the top-right button also toggles fullscreen.
+
 ## Around the city
 
-| [![City of Mist](photos/web/01.jpg)](photos/web/01.jpg) | [![The Golden Bridge](photos/web/02.jpg)](photos/web/02.jpg) |
+| [![City of Light](photos/web/01-en.jpg)](photos/web/01-en.jpg) | [![The Golden Bridge](photos/web/02.jpg)](photos/web/02.jpg) |
 | :---: | :---: |
-| **City of Mist** | **The Golden Bridge** |
+| **City of Light** | **The Golden Bridge** |
 | [![First platform](photos/web/03.jpg)](photos/web/03.jpg) | [![The view from the cable car](photos/web/04.jpg)](photos/web/04.jpg) |
 | **First platform** | **The view from the cable car** |
 | [![Gliding between arches](photos/web/05.jpg)](photos/web/05.jpg) | [![Over the rooftops](photos/web/06.jpg)](photos/web/06.jpg) |

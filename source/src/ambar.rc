@@ -1,0 +1,6 @@
+#include <winres.h>
+101 RCDATA "shaders\\ambar.hlsl"
+
+102 RCDATA "fonts\\Pretendard-Regular.otf"
+103 RCDATA "fonts\\Pretendard-Bold.otf"
+104 RCDATA "fonts\\OFL.txt"
